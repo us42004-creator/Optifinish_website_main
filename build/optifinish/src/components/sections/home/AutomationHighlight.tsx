@@ -6,7 +6,7 @@ const PRODUCTS = [
     name:   'Z-TAP',
     tag:    'Flagship',
     desc:   'Zero-touch robotic powder coating. Mimic a motion once — Z-TAP records, perfects, and replicates it flawlessly across every part.',
-    specs:  ['Motion mimic technology', 'Fairino FR5 robot platform', 'GEMA gun integration', 'Full line compatibility'],
+    specs:  ['Motion mimic technology', 'Collaborative robot platform', 'GEMA gun integration', 'Full line compatibility'],
   },
   {
     href:   '/products/automation/za01',

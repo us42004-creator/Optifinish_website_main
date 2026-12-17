@@ -139,7 +139,7 @@ export default function AutomationPage() {
                   {/* Spec bullets */}
                   <ul className="mt-5 grid gap-1.5 border-t border-black/[0.08] pt-4 sm:grid-cols-2 md:border-white/[0.06]">
                     {[
-                      '6-axis Fairino robot base with mimic-guided teaching',
+                      '6-axis collaborative robot with mimic-guided teaching',
                       'Fully proprietary software and capture system',
                       'Program build in under 2 minutes',
                       'Developed at OptiFinish Greater Noida R&D facility',
