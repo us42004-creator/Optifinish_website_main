@@ -6,7 +6,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Facility — Greater Noida Manufacturing & R&D | OptiFinish',
+  title: 'Facility — Greater Noida Manufacturing & R&D',
   description:
     'OptiFinish\'s Greater Noida manufacturing and R&D facility — where powder coating plants, curing ovens, Z-TAP automation robots, and ZA01 reciprocators are designed, built, tested, and commissioned for Indian industry.',
   keywords: [

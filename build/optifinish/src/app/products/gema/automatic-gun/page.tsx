@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'GEMA Automatic Powder Coating Gun — OptiGun PowerBoost® | OptiFinish',
+  title: 'GEMA Automatic Powder Coating Gun — OptiGun PowerBoost®',
   description:
     'GEMA OptiGun automatic powder coating gun with PowerBoost® — 110 kV electrostatic charging, superior Faraday cage penetration, and Digital Volume Control. Supplied and serviced by OptiFinish, authorised GEMA partner in India.',
   keywords: [

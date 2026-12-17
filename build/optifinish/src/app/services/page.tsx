@@ -5,7 +5,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Services — AMC, Commissioning, Spare Parts & Support | OptiFinish',
+  title: 'Services — AMC, Commissioning, Spare Parts & Support',
   description:
     'Comprehensive after-sales services for powder coating plants — AMC contracts, testing & commissioning, GEMA spare parts, troubleshooting, upgrades, retrofits, and coating trials. Pan-India service by OptiFinish.',
   keywords: [

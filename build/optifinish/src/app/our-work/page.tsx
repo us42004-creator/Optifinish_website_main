@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Our Work — Powder Coating Plant Installations & Case Studies | OptiFinish',
+  title: 'Our Work — Powder Coating Plant Installations & Case Studies',
   description:
     'Explore OptiFinish\'s portfolio of powder coating plant installations, curing oven projects, spray booths, and automation systems across India. Real installations, real results.',
   keywords: [

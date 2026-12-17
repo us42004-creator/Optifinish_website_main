@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'OPTI-ZA-18 Vertical Reciprocator — Automatic Powder Coating Line | OptiFinish',
+  title: 'OPTI-ZA-18 Vertical Reciprocator — Automatic Powder Coating Line',
   description:
     'OPTI-ZA-18 — OptiFinish proprietary slim-column vertical reciprocator. Mounts up to 6 automatic guns. Space-efficient design for new and retrofit automatic powder coating lines. Built in-house, Greater Noida.',
   keywords: [

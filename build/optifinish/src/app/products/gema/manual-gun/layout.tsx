@@ -3,7 +3,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, faqSchema, breadcrumbSc
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'GEMA Manual Powder Coating Gun — OptiFlex Pro Series | OptiFinish',
+  title: 'GEMA Manual Powder Coating Gun — OptiFlex Pro Series',
   description:
     'GEMA OptiFlex Pro Series manual powder coating guns — supplied and serviced by OptiFinish, authorised GEMA partner in India. Superior charging, ergonomic grip, precise control for manual powder application.',
   keywords: [

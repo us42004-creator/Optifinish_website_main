@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Curing Oven — Gas-Fired & Electric Powder Coating Ovens | OptiFinish',
+  title: 'Curing Oven — Gas-Fired & Electric Powder Coating Ovens',
   description:
     'Gas-fired and electric powder coating curing ovens manufactured in-house by OptiFinish. Batch and conveyorised configurations. ±5°C temperature uniformity. Custom-dimensioned to your production line.',
   keywords: [

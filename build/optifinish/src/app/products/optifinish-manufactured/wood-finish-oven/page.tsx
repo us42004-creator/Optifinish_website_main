@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Wood Finish Oven — Sublimation Transfer for Aluminium Profiles | OptiFinish',
+  title: 'Wood Finish Oven — Sublimation Transfer for Aluminium Profiles',
   description:
     'Wood finish ovens manufactured by OptiFinish for sublimation heat transfer on aluminium profiles — producing realistic wood-grain, marble, and pattern finishes at temperatures up to 210°C.',
   keywords: [

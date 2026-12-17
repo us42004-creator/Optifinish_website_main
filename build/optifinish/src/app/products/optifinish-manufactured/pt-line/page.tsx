@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Pretreatment Line — Iron Phosphating & Multi-Stage Systems | OptiFinish',
+  title: 'Pretreatment Line — Iron Phosphating & Multi-Stage Systems',
   description:
     'Pretreatment lines manufactured by OptiFinish — iron phosphating and multi-stage spray/dip systems for steel, aluminium, and galvanised substrates. Critical surface preparation before powder and liquid coating.',
   keywords: [

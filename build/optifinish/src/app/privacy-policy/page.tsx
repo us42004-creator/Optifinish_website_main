@@ -3,7 +3,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Privacy Policy | OptiFinish',
+  title: 'Privacy Policy',
   description:
     'Privacy Policy for OptiFinish (Value Added Coating Solutions Pvt. Ltd.) — how we collect, use, and protect your personal information.',
   alternates: { canonical: `${SITE.url}/privacy-policy` },

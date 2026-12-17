@@ -3,7 +3,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Terms of Use | OptiFinish',
+  title: 'Terms of Use',
   description:
     'Terms of Use for optifinish.in — the website of Value Added Coating Solutions Pvt. Ltd. Read our terms before using this site.',
   alternates: { canonical: `${SITE.url}/terms` },

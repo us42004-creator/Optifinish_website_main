@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr Electrostatic Spray Gun — Rotary & Corona Liquid Coating | OptiFinish',
+  title: 'Dürr Electrostatic Spray Gun — Rotary & Corona Liquid Coating',
   description:
     'Dürr EcoGun AS DC/EC electrostatic spray guns — electrostatic charging for wrap-around effect and dramatically improved transfer efficiency in liquid coating. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr electrostatic spray gun India','electrostatic liquid coating gun India','corona spray gun India','electrostatic coating equipment India','Durr EcoGun electrostatic India','OptiFinish Durr electrostatic','high transfer efficiency gun India'],

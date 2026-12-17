@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr EcoDose 2K — Two-Component Electronic Dosing System | OptiFinish',
+  title: 'Dürr EcoDose 2K — Two-Component Electronic Dosing System',
   description:
     'Dürr EcoDose 2K electronic two-component dosing system — precise, programmable mixing of base coat and hardener for 2K liquid coating applications. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr EcoDose 2K India','2K dosing system India','two component mixing system India','2K coating dosing India','Durr 2K system India','liquid 2K coating India','OptiFinish Durr EcoDose','two component paint mixing India'],

@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'GEMA Reciprocators — ZA Series Automation Axes | OptiFinish',
+  title: 'GEMA Reciprocators — ZA Series Automation Axes',
   description:
     'GEMA ZA Series reciprocators and automation axes — supplied by OptiFinish, authorised GEMA partner India. Motorised vertical gun traversal for automatic powder coating lines — precise, programmable, consistent coverage.',
   keywords: [

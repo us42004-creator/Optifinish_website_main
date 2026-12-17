@@ -3,14 +3,14 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Z-TAP Powder Coating Automation Robot — Mimic Once, Perfect Every Time | OptiFinish',
+  title: 'Z-TAP Powder Coating Automation Robot — Mimic Once, Perfect Every Time',
   description:
-    'Z-TAP is OptiFinish\'s proprietary powder coating automation robot. IMU motion capture technology records a skilled operator\'s spray pattern once, then replicates it with perfect consistency — reducing powder waste, labour costs, and reject rates.',
+    'Z-TAP is OptiFinish\'s proprietary powder coating automation robot. Mimic-guided teaching records a skilled operator\'s spray pattern once, then replicates it with perfect consistency — reducing powder waste, labour costs, and reject rates.',
   keywords: [
     'Z-TAP powder coating robot',
     'powder coating automation robot India',
     'automatic powder coating system India',
-    'IMU motion capture coating robot',
+    'mimic-guided coating robot',
     'powder coating robot India',
     'coating automation robot manufacturer India',
     'OptiFinish Z-TAP',
@@ -18,26 +18,26 @@ export const metadata: Metadata = {
     'Z-TAP robot system',
     'powder coating robot price India',
   ],
-  alternates: { canonical: `${SITE.url}/products/automation/z-tap` },
+  alternates: { canonical: 'https://ztap.optifinish.in' },
   openGraph: {
     ...defaultOpenGraph,
     title: 'Z-TAP — Powder Coating Automation Robot | OptiFinish',
-    description: 'Mimic once, perfect every time. Z-TAP uses IMU motion capture to replicate expert spray patterns with machine consistency. Proprietary OptiFinish technology.',
+    description: 'Mimic once, perfect every time. Z-TAP uses mimic-guided teaching to replicate expert spray patterns with machine consistency. Proprietary OptiFinish technology.',
     url: `${SITE.url}/products/automation/z-tap`,
   },
   twitter: {
     ...defaultTwitter,
     title: 'Z-TAP Powder Coating Robot | OptiFinish',
-    description: 'Mimic once, perfect every time. Z-TAP — proprietary IMU-based powder coating automation robot by OptiFinish.',
+    description: 'Mimic once, perfect every time. Z-TAP — proprietary mimic-guided powder coating automation robot by OptiFinish.',
   },
 };
 
 const productLD = productSchema({
   name: 'Z-TAP Coating Automation System',
-  description: 'Proprietary powder coating automation robot by OptiFinish. IMU motion capture records a skilled operator\'s spray pattern once, then replicates it with machine precision — reducing powder waste, reject rates, and labour dependency.',
+  description: 'Proprietary powder coating automation robot by OptiFinish. Mimic-guided teaching records a skilled operator\'s spray pattern once, then replicates it with machine precision — reducing powder waste, reject rates, and labour dependency.',
   url: '/products/automation/z-tap',
   category: 'Industrial Coating Automation',
-  keywords: ['Z-TAP', 'powder coating robot', 'coating automation', 'IMU motion capture', 'automatic powder coating'],
+  keywords: ['Z-TAP', 'powder coating robot', 'coating automation', 'mimic-guided coating', 'automatic powder coating'],
 });
 
 const breadcrumbLD = breadcrumbSchema([
@@ -50,7 +50,7 @@ const breadcrumbLD = breadcrumbSchema([
 const faqLD = faqSchema([
   {
     q: 'What is the Z-TAP powder coating robot?',
-    a: 'Z-TAP is a proprietary coating automation system developed by OptiFinish. It uses IMU (Inertial Measurement Unit) motion capture to record a skilled operator\'s spray pattern once, then replays it with machine-level consistency on every part — eliminating human variation in powder coating.',
+    a: 'Z-TAP is a proprietary coating automation system developed by OptiFinish. It uses mimic-guided teaching to record a skilled operator\'s spray pattern once, then replays it with machine-level consistency on every part — eliminating human variation in powder coating.',
   },
   {
     q: 'How does Z-TAP reduce powder coating costs?',
@@ -64,15 +64,15 @@ const faqLD = faqSchema([
 
 const howToLD = howToSchema({
   name: 'How to Automate Powder Coating with Z-TAP',
-  description: 'Z-TAP uses IMU motion capture to record a skilled operator\'s spray pattern and replicate it with machine consistency — eliminating variation and reducing waste.',
+  description: 'Z-TAP uses mimic-guided teaching to record a skilled operator\'s spray pattern and replicate it with machine consistency — eliminating variation and reducing waste.',
   steps: [
     {
       name: 'Set up Z-TAP on your booth',
       text: 'Mount the Z-TAP system on your existing powder coating booth. Z-TAP is designed to integrate with standard booth configurations and is compatible with GEMA and leading gun systems.',
     },
     {
-      name: 'Record the spray pattern with IMU motion capture',
-      text: 'A skilled operator performs one live spray demonstration. The IMU sensors in Z-TAP capture the exact motion path, gun angle, speed, and distance — recording it as a digital spray programme.',
+      name: 'Record the spray pattern by demonstration',
+      text: 'A skilled operator performs one live spray demonstration. Z-TAP captures the exact motion path, gun angle, speed, and distance — recording it as a digital spray programme.',
     },
     {
       name: 'Validate the recorded programme',

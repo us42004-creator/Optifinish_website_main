@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Blog — Powder Coating Guides, Equipment & Automation | OptiFinish',
+  title: 'Blog — Powder Coating Guides, Equipment & Automation',
   description:
     'Technical guides, comparisons, and resources on powder coating plants, curing ovens, GEMA equipment, Z-TAP automation, and industrial surface finishing — from OptiFinish India.',
   keywords: [

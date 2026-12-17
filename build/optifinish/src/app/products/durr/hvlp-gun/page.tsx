@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr HVLP Spray Gun — High Transfer Efficiency Liquid Coating | OptiFinish',
+  title: 'Dürr HVLP Spray Gun — High Transfer Efficiency Liquid Coating',
   description:
     'Dürr EcoGun AS MAN HVLP spray gun — supplied by OptiFinish, authorised Dürr distributor India. High Volume Low Pressure atomisation for premium topcoats, clear coats, and low-VOC water-based paints with significantly reduced overspray.',
   keywords: ['Durr HVLP gun India','HVLP spray gun India','high transfer efficiency spray gun','low overspray spray gun India','Durr EcoGun HVLP India','OptiFinish Durr gun','liquid coating gun India'],

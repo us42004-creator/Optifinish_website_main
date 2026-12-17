@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr Cup Gun — EcoGun 116 / 910 Gravity Feed Spray Gun | OptiFinish',
+  title: 'Dürr Cup Gun — EcoGun 116 / 910 Gravity Feed Spray Gun',
   description:
     'Dürr EcoGun 116 and EcoGun 910 gravity-feed cup guns — compact, versatile spray guns for touch-up, small batch, and detail liquid coating work. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr cup gun India','gravity feed spray gun India','Durr EcoGun 116 India','Durr EcoGun 910 India','touch up spray gun India','small batch spray gun India','OptiFinish Durr cup gun','detail coating gun India'],

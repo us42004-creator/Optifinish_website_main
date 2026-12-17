@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Powder Spray Booth — MS, SS-304 & Plastic Configurations | OptiFinish',
+  title: 'Powder Spray Booth — MS, SS-304 & Plastic Configurations',
   description:
     'Powder spray booths manufactured by OptiFinish — MS, SS-304, and plastic construction for manual and automatic powder coating lines. Custom-dimensioned, designed for GEMA and automatic gun compatibility.',
   keywords: [

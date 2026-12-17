@@ -7,7 +7,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr Liquid Coating Equipment — Authorised Distributor India | OptiFinish',
+  title: 'Dürr Liquid Coating Equipment — Authorised Distributor India',
   description:
     'OptiFinish is an authorised Dürr liquid coating distributor in India. HVLP, airless, air-assist, electrostatic guns, bell atomisers, EcoPump, and EcoDose 2K/3K dosing systems — supplied and serviced.',
   keywords: [

@@ -7,7 +7,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Vinayak Agencies — Industrial Paints & Powder Coatings | OptiFinish',
+  title: 'Vinayak Agencies — Industrial Paints & Powder Coatings',
   description:
     'Vinayak Agencies is one of India\'s largest authorised Kansai Nerolac industrial dealers — powder coatings, liquid paints, touch-up paints, and adhesives, always in stock.',
   keywords: [

@@ -7,7 +7,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE 
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'GEMA Powder Coating Equipment — Authorised Partner India | OptiFinish',
+  title: 'GEMA Powder Coating Equipment — Authorised Partner India',
   description:
     'OptiFinish is an authorised GEMA partner in India. Supply, commissioning, and after-sales support for GEMA manual guns, OptiGun automatic guns, reciprocators, OptiCentre OC08, and PP booths.',
   keywords: [

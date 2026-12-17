@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Liquid Spray Booth — MS Construction, Wet Paint | OptiFinish',
+  title: 'Liquid Spray Booth — MS Construction, Wet Paint',
   description:
     'Liquid spray booths manufactured by OptiFinish in MS construction for wet paint applications — cross-draft and downdraft configurations, exhaust filtration, custom-dimensioned to your production requirements.',
   keywords: [

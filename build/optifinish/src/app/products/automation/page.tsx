@@ -110,8 +110,8 @@ export default function AutomationPage() {
 
                   <p className="mt-4 max-w-2xl text-[0.82rem] leading-relaxed text-[#0A0A0A]/65 md:text-white/42">
                     Z-TAP is OptiFinish&apos;s flagship powder coating robot — a 6-axis system that
-                    captures a human operator&apos;s spray motion once using IMU sensors and
-                    LightRoom capture, then replicates it with mechanical precision across every
+                    captures a human operator&apos;s spray motion once through mimic-guided
+                    teaching, then replicates it with mechanical precision across every
                     part. No programming. No code. Ready in under 2 minutes.
                   </p>
 
@@ -139,9 +139,9 @@ export default function AutomationPage() {
                   {/* Spec bullets */}
                   <ul className="mt-5 grid gap-1.5 border-t border-black/[0.08] pt-4 sm:grid-cols-2 md:border-white/[0.06]">
                     {[
-                      '6-axis Fairino robot base with IMU-based motion capture',
+                      '6-axis Fairino robot base with mimic-guided teaching',
                       'Fully proprietary software and capture system',
-                      'LightRoom capture — program build in under 2 minutes',
+                      'Program build in under 2 minutes',
                       'Developed at OptiFinish Greater Noida R&D facility',
                     ].map((spec) => (
                       <li

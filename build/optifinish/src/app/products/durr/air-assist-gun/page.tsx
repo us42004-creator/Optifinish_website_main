@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr Air-Assist Airless Spray Gun — Balanced Finish Quality | OptiFinish',
+  title: 'Dürr Air-Assist Airless Spray Gun — Balanced Finish Quality',
   description:
     'Dürr EcoGun AA air-assist airless spray gun — combines hydraulic atomisation with low-volume air assist for improved atomisation quality at lower pressure. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr air assist gun India','air assist airless gun India','air-assisted spray gun India','Durr EcoGun AA India','industrial coating gun India','OptiFinish Durr spray gun','liquid coating equipment India'],

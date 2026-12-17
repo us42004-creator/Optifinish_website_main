@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr EcoPump — Fluid Handling for Liquid Paint Shops | OptiFinish',
+  title: 'Dürr EcoPump — Fluid Handling for Liquid Paint Shops',
   description:
     'Dürr EcoPump fluid transfer and circulation systems — designed for reliable, low-pulsation paint supply in industrial liquid coating lines. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr EcoPump India','paint pump India','industrial paint pump India','fluid handling liquid coating India','Durr pump India','paint circulation system India','OptiFinish Durr pump','liquid coating fluid supply India'],

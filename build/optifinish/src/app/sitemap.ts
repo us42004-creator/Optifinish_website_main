@@ -17,7 +17,6 @@ const STATIC_ROUTES: { url: string; priority: number; changeFrequency: MetadataR
   { url: '/products/optifinish-manufactured/pt-line',                 priority: 0.75, changeFrequency: 'monthly', lastmod: '2025-06-01' },
   { url: '/products/optifinish-manufactured/wood-finish-oven',        priority: 0.72, changeFrequency: 'monthly', lastmod: '2025-06-01' },
   { url: '/products/automation',                                       priority: 0.90, changeFrequency: 'monthly', lastmod: '2025-06-01' },
-  { url: '/products/automation/z-tap',                                priority: 0.88, changeFrequency: 'monthly', lastmod: '2025-06-01' },
   { url: '/products/automation/za01',                                  priority: 0.85, changeFrequency: 'monthly', lastmod: '2025-06-01' },
   { url: '/products/automation/sieve-machine',                        priority: 0.78, changeFrequency: 'monthly', lastmod: '2025-06-01' },
   { url: '/products/automation/auto-spray-optimisation',              priority: 0.75, changeFrequency: 'monthly', lastmod: '2025-06-01' },

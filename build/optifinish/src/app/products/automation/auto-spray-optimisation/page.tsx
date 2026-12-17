@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Auto Spray Optimisation — Intelligent Coating Control | OptiFinish',
+  title: 'Auto Spray Optimisation — Intelligent Coating Control',
   description:
     'OptiFinish Auto Spray Optimisation system — intelligent process control for automatic powder coating lines. Synchronises gun triggering, conveyor speed, and spray parameters to eliminate waste and ensure consistent film build.',
   keywords: [

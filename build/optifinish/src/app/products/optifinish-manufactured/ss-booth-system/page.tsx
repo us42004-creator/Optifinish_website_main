@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'SS-304 Booth System — Pollution-Free Powder Coating Booth | OptiFinish',
+  title: 'SS-304 Booth System — Pollution-Free Powder Coating Booth',
   description:
     'SS-304 stainless steel booth systems manufactured by OptiFinish — fully pollution-free construction, easy-clean surfaces, suitable for food, pharmaceutical, and precision powder coating applications.',
   keywords: [

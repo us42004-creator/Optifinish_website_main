@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'GEMA OptiCentre OC08 — Fully Automatic Powder Management | OptiFinish',
+  title: 'GEMA OptiCentre OC08 — Fully Automatic Powder Management',
   description:
     'GEMA OptiCentre OC08 automatic powder centre — supplied by OptiFinish, authorised GEMA partner India. Fully automated powder feed, colour change, and recovery management for high-volume powder coating lines.',
   keywords: [

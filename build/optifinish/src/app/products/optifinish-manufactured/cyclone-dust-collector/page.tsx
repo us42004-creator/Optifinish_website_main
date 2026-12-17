@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Cyclone & Dust Collector — 92–96% Powder Recovery | OptiFinish',
+  title: 'Cyclone & Dust Collector — 92–96% Powder Recovery',
   description:
     'Modular cyclone and dust collector systems manufactured by OptiFinish — 92–96% first-pass powder recovery, 3,000–32,000 CMH airflow, MS or SS-304 construction, secondary bag filter for CPCB compliance.',
   keywords: [

@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'PS Vibratory Sieve Machine — Powder Recovery & Recycling | OptiFinish',
+  title: 'PS Vibratory Sieve Machine — Powder Recovery & Recycling',
   description:
     'OptiFinish PS Vibratory Sieve Machine — reconditions and recycles recovered powder coating material. Removes agglomerates and contamination before recirculation, maintaining powder quality and reducing material waste.',
   keywords: [

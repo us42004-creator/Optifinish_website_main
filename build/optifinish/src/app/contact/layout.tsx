@@ -28,7 +28,7 @@ const contactPageLD = {
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Contact OptiFinish — Get a Quote for Coating Equipment | OptiFinish',
+  title: 'Contact OptiFinish — Get a Quote for Coating Equipment',
   description:
     'Request a quote for powder coating plants, curing ovens, spray booths, GEMA guns, or Dürr liquid coating equipment. OptiFinish responds within 1 business day.',
   keywords: [

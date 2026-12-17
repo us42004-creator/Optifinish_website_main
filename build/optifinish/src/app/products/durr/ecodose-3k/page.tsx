@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr EcoDose 3K — Three-Component Electronic Dosing System | OptiFinish',
+  title: 'Dürr EcoDose 3K — Three-Component Electronic Dosing System',
   description:
     'Dürr EcoDose 3K electronic three-component dosing — precise metering of base coat, hardener, and thinner for complex 3K liquid coating formulations. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr EcoDose 3K India','3K dosing system India','three component mixing India','3K coating system India','Durr 3K India','OptiFinish Durr 3K','multi component paint dosing India'],

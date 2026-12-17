@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr Airless Spray Gun — High-Pressure Liquid Coating | OptiFinish',
+  title: 'Dürr Airless Spray Gun — High-Pressure Liquid Coating',
   description:
     'Dürr EcoGun AL MAN/AUTO airless spray guns — high-pressure hydraulic atomisation for fast, high-build liquid coating applications. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr airless spray gun India','airless spray gun India','hydraulic atomisation spray gun','high pressure spray gun India','Durr EcoGun airless India','industrial airless spray gun India','OptiFinish Durr airless gun'],

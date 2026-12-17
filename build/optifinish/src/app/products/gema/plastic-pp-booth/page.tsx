@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Plastic PP Booth — Quick Colour-Change Polypropylene Booth | OptiFinish',
+  title: 'Plastic PP Booth — Quick Colour-Change Polypropylene Booth',
   description:
     'GEMA Plastic / PP Booth — fully polypropylene construction for fastest manual colour-change in powder coating. No metal substrate, no rust contamination, wipe-clean surfaces. Supplied by OptiFinish, authorised GEMA partner India.',
   keywords: [

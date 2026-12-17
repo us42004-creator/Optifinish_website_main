@@ -4,7 +4,7 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Dürr Bell Atomiser — Rotary Electrostatic for Automatic Lines | OptiFinish',
+  title: 'Dürr Bell Atomiser — Rotary Electrostatic for Automatic Lines',
   description:
     'Dürr EcoBell3 rotary bell atomiser — high-speed rotary electrostatic atomisation for automatic liquid coating lines. Exceptional transfer efficiency, fine atomisation, and consistent film build. Supplied by OptiFinish, authorised Dürr distributor India.',
   keywords: ['Durr bell atomiser India','rotary bell atomiser India','EcoBell3 India','rotary atomiser liquid coating India','automatic liquid coating India','Durr EcoBell India','OptiFinish Durr bell atomiser'],
