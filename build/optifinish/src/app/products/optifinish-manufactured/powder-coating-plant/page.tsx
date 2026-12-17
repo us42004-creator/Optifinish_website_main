@@ -4,9 +4,9 @@ import { metadataBase, defaultOpenGraph, defaultTwitter, productSchema, breadcru
 
 export const metadata: Metadata = {
   metadataBase,
-  title: 'Powder Coating Plant — Turnkey Conveyorised Lines | OptiFinish',
+  title: 'Powder Coating Plant Manufacturer in India — Conveyorised Lines',
   description:
-    'Complete turnkey powder coating plant — manual batch or fully conveyorised automatic. 375+ plants installed across India. Custom engineered, manufactured, and commissioned from our Greater Noida facility.',
+    'Powder coating plant manufacturer in India: manual batch or conveyorised automatic plants, with price and setup cost quoted to your line. 375+ plants installed, built in Greater Noida.',
   keywords: [
     'powder coating plant India',
     'turnkey powder coating plant',
@@ -81,7 +81,7 @@ export default function PowderCoatingPlantPage() {
       eyebrow="Conveyorised Line — Manual & Automatic"
       headline="Complete line."
       headlineAccent="One roof. One team."
-      subline="A turnkey powder coating plant engineered, fabricated, assembled, and commissioned by OptiFinish — from a 5-metre manual batch line to a 300-metre fully automatic conveyorised production system. 375+ plants installed across Indian industry."
+      subline="A turnkey manual or conveyorised powder coating plant, engineered, fabricated, assembled, and commissioned by OptiFinish — from a 5-metre manual batch line to a 300-metre fully automatic conveyorised production system. 375+ plants installed by a powder coating plant manufacturer in India."
       heroStats={[
         { val: '375+', label: 'Manual plants installed' },
         { val: '75+', label: 'Conveyor lines delivered' },
@@ -108,6 +108,7 @@ export default function PowderCoatingPlantPage() {
         'Siemens PLC control panels with VFD drives on all major motors',
         'Full site commissioning and operator training included — we don\'t leave until it runs',
         '375+ manual plants and 75+ conveyor lines installed across Indian industry',
+        'Powder coating plant price and setup cost quoted to your line length, capacity, automation level and substrate',
       ]}
 
       steps={[
