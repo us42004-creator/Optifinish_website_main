@@ -1,45 +1,20 @@
 import type { MetadataRoute } from 'next';
 
+const PRIVATE = ['/sandbox/', '/wireframe/', '/studio/', '/api/'];
+const AGENTS = [
+  'Googlebot', 'Bingbot', 'Applebot',
+  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User',
+  'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai', 'Claude-Web',
+  'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Meta-ExternalAgent', 'CCBot', 'cohere-ai',
+];
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      {
-        userAgent: '*',
-        allow: '/',
-        disallow: ['/sandbox/', '/wireframe/', '/studio/', '/api/'],
-      },
-      {
-        userAgent: 'GPTBot',
-        allow: '/',
-        disallow: ['/sandbox/', '/wireframe/', '/studio/', '/api/'],
-      },
-      {
-        userAgent: 'CCBot',
-        allow: '/',
-        disallow: ['/sandbox/', '/wireframe/', '/studio/', '/api/'],
-      },
-      {
-        userAgent: 'Google-Extended',
-        allow: '/',
-      },
-      {
-        userAgent: 'Meta-ExternalAgent',
-        allow: '/',
-      },
-      {
-        userAgent: 'anthropic-ai',
-        allow: '/',
-      },
-      {
-        userAgent: 'Claude-Web',
-        allow: '/',
-      },
-      {
-        userAgent: 'PerplexityBot',
-        allow: '/',
-      },
+      { userAgent: '*', allow: '/', disallow: PRIVATE },
+      ...AGENTS.map((userAgent) => ({ userAgent, allow: '/', disallow: PRIVATE })),
     ],
-    sitemap: 'https://optifinish.in/sitemap.xml',
-    host: 'https://optifinish.in',
+    sitemap: 'https://www.optifinish.in/sitemap.xml',
+    host: 'https://www.optifinish.in',
   };
 }

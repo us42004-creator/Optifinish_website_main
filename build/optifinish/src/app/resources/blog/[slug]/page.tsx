@@ -5,7 +5,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { marked } from 'marked';
 import matter from 'gray-matter';
-import { getHtmlPostBySlug } from '@/lib/blog-html';
+import { getHtmlPostBySlug, getAllHtmlPosts } from '@/lib/blog-html';
+import ReadingProgress from '@/components/ui/ReadingProgress';
 import postsData from '@/content/blog/index.json';
 import { metadataBase, defaultOpenGraph, defaultTwitter, articleSchema, breadcrumbSchema, faqSchema, SITE } from '@/lib/seo';
 import fs from 'fs';
@@ -27,8 +28,15 @@ type MdxFrontmatter = {
   metaDescription?: string;
 };
 
-// Force dynamic so new HTML files appear without a rebuild
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
+
+export function generateStaticParams() {
+  const slugs = new Set<string>((postsData as PostData[]).map((p) => p.slug));
+  for (const p of getAllHtmlPosts()) slugs.add(p.slug);
+  return [...slugs].map((slug) => ({ slug }));
+}
+
+const cleanTitle = (t: string) => t.replace(/\s*[|—-]\s*OptiFinish$/i, '');
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -44,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = post.coverImage ?? SITE.ogImage;
     return {
       metadataBase,
-      title: post.title,
+      title: cleanTitle(post.title),
       description: post.excerpt,
       keywords: post.tags,
       alternates: { canonical: `${SITE.url}/resources/blog/${post.slug}` },
@@ -78,7 +86,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       }
     } catch {}
 
-    const title       = fm?.metaTitle ?? fm?.title ?? mdxPost.title;
+    const title       = cleanTitle(fm?.metaTitle ?? fm?.title ?? mdxPost.title);
     const description = fm?.metaDescription ?? fm?.excerpt ?? mdxPost.excerpt;
     const keywords    = fm?.tags ?? mdxPost.tags ?? [];
     const ogImage     = fm?.coverImage ?? mdxPost.coverImage ?? SITE.ogImage;
@@ -131,6 +139,7 @@ export default async function BlogPostPage({ params }: Props) {
       url: `/resources/blog/${post.slug}`,
       image: post.coverImage ?? undefined,
       datePublished: post.date,
+      keywords: post.tags,
     });
     const bcLD = breadcrumbSchema([
       { name: 'Home', href: '/' },
@@ -143,7 +152,7 @@ export default async function BlogPostPage({ params }: Props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLD) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bcLD) }} />
         {faqLD && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLD) }} />}
-        <PostLayout post={post} body={body} />
+        <PostLayout post={post} body={body} faqs={post.faqs} />
       </>
     );
   }
@@ -187,6 +196,7 @@ export default async function BlogPostPage({ params }: Props) {
       url: `/resources/blog/${mdxPost.slug}`,
       image: coverImage ?? undefined,
       datePublished: fm?.date ?? mdxPost.date,
+      keywords: fm?.tags ?? mdxPost.tags,
     });
     const bcLD = breadcrumbSchema([
       { name: 'Home', href: '/' },
@@ -201,7 +211,7 @@ export default async function BlogPostPage({ params }: Props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLD) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bcLD) }} />
         {faqLD && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLD) }} />}
-        <PostLayout post={post} body={body} isMdx />
+        <PostLayout post={post} body={body} faqs={fm?.faqs} isMdx />
       </>
     );
   }
@@ -213,7 +223,9 @@ function PostLayout({
   post,
   body,
   isMdx = false,
+  faqs,
 }: {
+  faqs?: { q: string; a: string }[];
   post: {
     title: string;
     slug: string;
@@ -228,6 +240,7 @@ function PostLayout({
 }) {
   return (
     <div className="min-h-svh bg-[#f1efea] text-ink">
+      <ReadingProgress />
 
       {/* Back nav */}
       <div className="border-b border-black/10 bg-[#f1efea]/80 backdrop-blur">
@@ -296,6 +309,20 @@ function PostLayout({
         )}
       </div>
 
+      {faqs && faqs.length > 0 && (
+        <section className="mx-auto max-w-3xl px-5 pb-12 md:px-8">
+          <h2 className="font-serif text-[2rem] font-semibold tracking-[-0.03em] text-ink">Frequently asked questions</h2>
+          {faqs.map(({ q, a }) => (
+            <div key={q} className="border-b border-black/10 py-5">
+              <h3 className="text-base font-bold text-ink">{q}</h3>
+              <p className="mt-2 leading-[1.8] text-black/65">{a}</p>
+            </div>
+          ))}
+        </section>
+      )}
+
+      <RelatedPosts slug={post.slug} />
+
       {/* CTA */}
       <div className="border-t border-black/10 bg-ink px-5 py-16 text-center text-white md:px-8">
         <p className="text-[0.56rem] font-bold uppercase tracking-[0.26em] text-white/40">
@@ -313,5 +340,35 @@ function PostLayout({
       </div>
 
     </div>
+  );
+}
+
+function RelatedPosts({ slug }: { slug: string }) {
+  const all = postsData as PostData[];
+  const self = all.find((p) => p.slug === slug);
+  const tags = new Set((self?.tags ?? []).map((t) => t.toLowerCase()));
+  const picks = all
+    .filter((p) => p.slug !== slug)
+    .map((p) => ({ p, score: p.tags.filter((t) => tags.has(t.toLowerCase())).length + (/z-tap|robot/i.test(p.title) ? 0.5 : 0) }))
+    .sort((a, b) => b.score - a.score || b.p.date.localeCompare(a.p.date))
+    .slice(0, 3)
+    .map(({ p }) => p);
+  if (!picks.length) return null;
+  return (
+    <section className="mx-auto max-w-3xl px-5 pb-16 md:px-8">
+      <h2 className="font-serif text-[2rem] font-semibold tracking-[-0.03em] text-ink">Keep reading</h2>
+      <div className="mt-5 grid gap-3 sm:grid-cols-3">
+        {picks.map((p) => (
+          <Link
+            key={p.slug}
+            href={`/resources/blog/${p.slug}`}
+            className="group rounded-2xl border border-black/10 bg-white/60 p-4 transition duration-200 hover:-translate-y-1 hover:border-yellow hover:shadow-md"
+          >
+            <p className="text-sm font-bold leading-snug text-ink group-hover:underline">{p.title}</p>
+            <p className="mt-2 text-xs text-black/50">{p.readingTime} min read</p>
+          </Link>
+        ))}
+      </div>
+    </section>
   );
 }

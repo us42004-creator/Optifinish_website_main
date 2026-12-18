@@ -4,6 +4,7 @@
  * GlobalNarrative — Multinational provenance strip + product carousel
  */
 
+import LazyVideo from '@/components/ui/LazyVideo';
 import { useRef, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -40,7 +41,7 @@ const CAROUSEL = [
     id: 'ztap',
     name: 'Z-TAP',
     tag: 'Automation',
-    media: '/images/products/ztap/ztap-demo-full.mp4',
+    media: '/images/products/ztap/ztap-demo-card.mp4',
     type: 'video' as const,
     href: '/products/automation/z-tap',
   },
@@ -232,12 +233,8 @@ function ProductCarousel() {
             {/* Media */}
             <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#111]">
               {product.type === 'video' ? (
-                <video
+                <LazyVideo
                   src={product.media}
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
               ) : (

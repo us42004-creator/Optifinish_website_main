@@ -8,8 +8,15 @@ const SECURITY_HEADERS = [
 ];
 
 const nextConfig: NextConfig = {
+  compress: true,
+  poweredByHeader: false,
+  experimental: { optimizePackageImports: ['lucide-react', 'framer-motion', 'gsap'] },
   async headers() {
     return [
+      {
+        source: '/:path*\\.(mp4|webp|png|jpg|jpeg|svg|avif|woff2)',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }],
+      },
       {
         source: '/(.*)',
         headers: SECURITY_HEADERS,
@@ -79,6 +86,8 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 60 * 60 * 24 * 30,
     remotePatterns: [
       {
         protocol: 'https',

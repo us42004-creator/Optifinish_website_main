@@ -7,7 +7,7 @@ import { getAllHtmlPosts } from '@/lib/blog-html';
 import BlogGrid from './BlogGrid';
 import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, faqSchema, SITE } from '@/lib/seo';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   metadataBase,

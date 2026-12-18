@@ -1,5 +1,6 @@
 'use client';
 
+import LazyVideo from '@/components/ui/LazyVideo';
 import { useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -24,12 +25,12 @@ const PRODUCTS = [
       'Full coating line compatible',
       '6-axis robotic arm',
     ],
-    images: [null, '/images/products/ztap/step-mimic.gif', '/images/products/ztap/step-deploy.gif'] as (string | null)[],
+    images: [null, '/images/products/ztap/step-mimic.mp4', '/images/products/ztap/step-deploy.mp4'] as (string | null)[],
     placeholderAccent: '#FECE00',
-    heroVideo: '/images/products/ztap/ztap-demo-full.mp4' as string | undefined,
+    heroVideo: '/images/products/ztap/ztap-demo-card.mp4' as string | undefined,
     heroImage: undefined as string | undefined,
-    detailImage: '/images/products/ztap/step-mimic.gif' as string | undefined,
-    inUseImage: '/images/products/ztap/step-deploy.gif' as string | undefined,
+    detailImage: '/images/products/ztap/step-mimic.mp4' as string | undefined,
+    inUseImage: '/images/products/ztap/step-deploy.mp4' as string | undefined,
   },
   {
     id: 'za01',
@@ -192,7 +193,7 @@ export default function ProprietaryAutomation() {
             >
               {/* Carousel image viewport */}
               <div
-                className={`relative w-full overflow-hidden ${product.images[currentImgIndex]?.endsWith('.gif') ? 'aspect-[16/9]' : 'aspect-[3/4]'}`}
+                className={`relative w-full overflow-hidden ${product.images[currentImgIndex]?.endsWith('.mp4') ? 'aspect-[16/9]' : 'aspect-[3/4]'}`}
                 style={{ background: '#f0f0f0' }}
               >
                 <AnimatePresence mode="wait">
@@ -214,11 +215,11 @@ export default function ProprietaryAutomation() {
                         className="absolute inset-0 h-full w-full object-cover"
                       />
                     ) : product.images[currentImgIndex] ? (
-                      product.images[currentImgIndex]!.endsWith('.gif') ? (
+                      product.images[currentImgIndex]!.endsWith('.mp4') ? (
                         /* eslint-disable-next-line @next/next/no-img-element */
-                        <img
+                        <LazyVideo
                           src={product.images[currentImgIndex]!}
-                          alt={product.name}
+                          label={product.name}
                           className="absolute inset-0 h-full w-full object-contain"
                         />
                       ) : (
@@ -499,9 +500,9 @@ export default function ProprietaryAutomation() {
                       >
                         <div className="relative aspect-[16/9] w-full bg-white/60">
                           {product[key] ? (
-                            product[key]!.endsWith('.gif') ? (
+                            product[key]!.endsWith('.mp4') ? (
                               /* eslint-disable-next-line @next/next/no-img-element */
-                              <img src={product[key]!} alt={label} className="absolute inset-0 h-full w-full object-contain" />
+                              <LazyVideo src={product[key]!} label={label} className="absolute inset-0 h-full w-full object-contain" />
                             ) : (
                               <Image src={product[key]!} alt={label} fill className="object-cover object-center" sizes="27vw" />
                             )

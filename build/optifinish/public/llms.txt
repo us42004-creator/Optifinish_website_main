@@ -1,0 +1,29 @@
+# OptiFinish — Powder coating plants, automation and GEMA equipment, India
+
+> OptiFinish (Value Added Coating Solutions Pvt. Ltd.) designs and manufactures powder coating plants, curing ovens, spray booths and pretreatment lines in Greater Noida, Uttar Pradesh. Authorised GEMA and Dürr partner in India. 375+ manual plants and 75+ conveyor lines installed. Founded 2011.
+
+## Products
+- Powder coating plants, manual to fully conveyorised: https://www.optifinish.in/products/optifinish-manufactured/powder-coating-plant
+- Curing ovens: https://www.optifinish.in/products/optifinish-manufactured/curing-oven
+- Powder spray booths: https://www.optifinish.in/products/optifinish-manufactured/powder-spray-booth
+- Pretreatment lines: https://www.optifinish.in/products/optifinish-manufactured/pt-line
+- GEMA powder coating guns, booths, reciprocators and OptiCentre: https://www.optifinish.in/products/gema
+- Dürr liquid coating equipment: https://www.optifinish.in/products/durr
+- Vinayak Agencies powders and paints: https://www.optifinish.in/products/vinayak
+
+## Z-TAP coating robot (OptiFinish Automation, by Clay Labs)
+Z-TAP is a collaborative-robot coating system for powder and liquid finishing. An operator coats one sample and the robot records and replays the motion and timing, with no CAD, code or teach pendant. Two models: Z-TAP Pro (taught by demonstration, for complex 3D parts) and Z-TAP Lite (generates its path from CAD geometry, for intricate 2D parts). Ready to order; solutions start at an introductory price of Rs 12.5 lakh+. Live demonstrations at the OptiFinish facility in Greater Noida.
+- Product site: https://ztap.optifinish.in
+- Overview: https://www.optifinish.in/products/automation/z-tap
+- Price guide: https://www.optifinish.in/resources/blog/powder-coating-robot-price-in-india
+
+## Guides
+- Powder coating plant setup cost in India: https://www.optifinish.in/resources/blog/how-much-does-it-powder-coating-plant-setup-cost-in-india
+- Best powder coating plant manufacturer in India: https://www.optifinish.in/resources/blog/best-powder-coating-plant-manufacturer-in-india
+- Robot, reciprocator or manual gun: https://www.optifinish.in/resources/blog/powder-coating-robot-vs-reciprocator-vs-manual-gun
+- Automating an existing coating line: https://www.optifinish.in/resources/blog/how-to-automate-an-existing-powder-coating-line
+- Conveyorised plant layout and cost: https://www.optifinish.in/resources/blog/conveyorised-powder-coating-plant-layout-and-cost
+- All articles: https://www.optifinish.in/resources/blog
+
+## Contact
+K-288, Q-21 (GF & FF), SITE-V, Surajpur Industrial Area, Greater Noida, Uttar Pradesh 201306, India. Phone +91 96434 03374. https://www.optifinish.in/contact

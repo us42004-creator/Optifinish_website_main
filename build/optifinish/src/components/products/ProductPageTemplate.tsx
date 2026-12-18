@@ -1,5 +1,6 @@
 'use client';
 
+import LazyVideo from '@/components/ui/LazyVideo';
 import { useState, useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -695,6 +696,7 @@ export default function ProductPageTemplate({
                   muted
                   loop
                   playsInline
+                  preload="metadata"
                   style={{ width: '100%', height: '100%', display: 'block', objectFit: 'fill' }}
                   ref={(el) => { if (el) el.playbackRate = 1.5; }}
                 />
@@ -996,7 +998,7 @@ export default function ProductPageTemplate({
               {/* Left — video fills full column height */}
               <div className="relative min-h-[260px] overflow-hidden rounded-[1.4rem] bg-black md:h-full">
                 {v.videoSrc && (
-                  <video src={v.videoSrc} autoPlay muted loop playsInline className="absolute inset-0 h-full w-full object-cover" />
+                  <LazyVideo src={v.videoSrc} className="absolute inset-0 h-full w-full object-cover" />
                 )}
               </div>
               {/* Right — 2×2 grid if 4 imgs, else 2+1 layout */}

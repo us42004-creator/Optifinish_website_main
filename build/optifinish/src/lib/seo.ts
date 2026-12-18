@@ -360,7 +360,9 @@ export function articleSchema({
   datePublished,
   dateModified,
   authorName = SITE.name,
+  keywords,
 }: {
+  keywords?: string[];
   title: string;
   description: string;
   url: string;
@@ -387,6 +389,8 @@ export function articleSchema({
       '@id': `${SITE.url}/#organization`,
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE.url}${url}` },
+    inLanguage: 'en-IN',
+    ...(keywords && keywords.length ? { keywords: keywords.join(', ') } : {}),
   };
 }
 
