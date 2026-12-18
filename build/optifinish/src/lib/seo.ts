@@ -35,7 +35,7 @@ export const ADDRESS = {
 
 export const SOCIAL = {
   linkedin:  'https://www.linkedin.com/company/value-added-coating-solution',
-  youtube:   'https://www.youtube.com/@vacspl',
+  youtube:   'https://www.youtube.com/@Optifinish-Vacspl',
   instagram: 'https://www.instagram.com/vacspl',
   facebook:  'https://www.facebook.com/optifinish.connect',
 };
