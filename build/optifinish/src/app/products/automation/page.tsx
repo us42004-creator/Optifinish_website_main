@@ -3,6 +3,7 @@ import CategoryHero from '@/components/products/CategoryHero';
 import ProductCard from '@/components/products/ProductCard';
 import CrossCategoryNav from '@/components/products/CrossCategoryNav';
 import HomeCTA from '@/components/sections/home/HomeCTA';
+import LazyVideo from '@/components/ui/LazyVideo';
 import { metadataBase, defaultOpenGraph, defaultTwitter, breadcrumbSchema, SITE } from '@/lib/seo';
 
 export const metadata: Metadata = {
@@ -52,7 +53,7 @@ export default function AutomationPage() {
         headlineAccent="like a coater."
         subline="Every automation product from OptiFinish is developed entirely in-house — from the Z-TAP robot to the OPTI-ZA-18 reciprocator and the PS Vibratory Sieve Machine. No licensing. No rebadging. Ours."
         stats={[
-          { value: '99.4%', label: 'Coat accuracy (Z-TAP)' },
+          { value: '±0.5mm', label: 'Path repeatability (Z-TAP)' },
           { value: '3×', label: 'Throughput increase' },
           { value: '100%', label: 'Proprietary development' },
         ]}
@@ -76,20 +77,15 @@ export default function AutomationPage() {
             {/* Z-TAP — Wide hero card */}
             <div className="sm:col-span-2">
               <div className="group overflow-hidden rounded-[1.2rem] border border-black/[0.08] bg-white transition-all duration-300 hover:border-[#FECE00]/50 md:border-[#FECE00]/[0.12] md:bg-[#FECE00]/[0.04] md:hover:border-[#FECE00]/[0.22]">
-                {/* Image placeholder — wide */}
-                <div className="relative flex aspect-[21/6] w-full items-center justify-center overflow-hidden bg-[#f0eeeb] md:aspect-[21/7] md:bg-white/[0.025]">
-                  <div
-                    className="pointer-events-none absolute inset-0 opacity-[0.06]"
-                    style={{
-                      backgroundImage:
-                        'linear-gradient(rgba(254,206,0,1) 1px, transparent 1px), linear-gradient(90deg, rgba(254,206,0,1) 1px, transparent 1px)',
-                      backgroundSize: '40px 40px',
-                    }}
+                {/* Z-TAP demo video */}
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-black sm:aspect-[21/8]">
+                  <LazyVideo
+                    src="/images/products/ztap/ztap-demo-card.mp4"
+                    poster="/images/products/ztap/step-mimic.webp"
+                    label="Z-TAP powder coating robot demonstration"
+                    className="absolute inset-0 h-full w-full object-cover"
                   />
                   <div className="absolute left-0 right-0 top-0 h-[2px] bg-[#FECE00]/40" />
-                  <span className="relative text-[9px] font-semibold uppercase tracking-[0.24em] text-black/20 md:text-white/15">
-                    Z-TAP Robot System · image
-                  </span>
                 </div>
 
                 <div className="p-6 md:p-8">
@@ -109,21 +105,22 @@ export default function AutomationPage() {
                   </div>
 
                   <p className="mt-4 max-w-2xl text-[0.82rem] leading-relaxed text-[#0A0A0A]/65 md:text-white/42">
-                    Z-TAP is OptiFinish&apos;s flagship powder coating robot — a 6-axis system that
-                    captures a human operator&apos;s spray motion once through mimic-guided
-                    teaching, then replicates it with mechanical precision across every
-                    part. No programming. No code. Ready in under 2 minutes.
+                    Z-TAP is OptiFinish&apos;s flagship powder coating robot — a 6-axis collaborative
+                    robot that learns from an operator coating one sample, then repeats the
+                    path, timing and speed on every part. No CAD, no code, no teach pendant.
+                    Ready to order in two models: Z-TAP Pro for complex 3D parts and Z-TAP Lite
+                    for intricate 2D parts. Starting at an introductory price of ₹12.5 lakh+.
                   </p>
 
                   {/* Stats grid */}
                   <div className="mt-6 grid grid-cols-3 gap-3 border-t border-black/[0.08] pt-6 sm:grid-cols-6 md:border-white/[0.06]">
                     {[
-                      { value: '99.4%', label: 'Coat accuracy' },
                       { value: '±0.5mm', label: 'Path repeatability' },
-                      { value: '3×', label: 'Throughput' },
-                      { value: '↓80%', label: 'Setup time' },
                       { value: '<2%', label: 'Defect rate' },
-                      { value: '<50ms', label: 'Tag latency' },
+                      { value: '3×', label: 'Throughput' },
+                      { value: '<2 min', label: 'Program publish' },
+                      { value: '<5 min', label: 'Capture + publish' },
+                      { value: '₹12.5L+', label: 'Starting price' },
                     ].map((s) => (
                       <div key={s.label} className="text-center">
                         <div className="font-display text-[1.1rem] font-black leading-none text-[#0A0A0A] md:text-[#FECE00]">
@@ -139,10 +136,10 @@ export default function AutomationPage() {
                   {/* Spec bullets */}
                   <ul className="mt-5 grid gap-1.5 border-t border-black/[0.08] pt-4 sm:grid-cols-2 md:border-white/[0.06]">
                     {[
-                      '6-axis collaborative robot with mimic-guided teaching',
-                      'Fully proprietary software and capture system',
-                      'Program build in under 2 minutes',
-                      'Developed at OptiFinish Greater Noida R&D facility',
+                      'Z-TAP Pro: taught by demonstration, for complex 3D parts',
+                      'Z-TAP Lite: built from CAD geometry, for intricate 2D parts',
+                      'CE-certified collaborative robot for liquid and powder finishing',
+                      'Live demo at the OptiFinish facility, Greater Noida',
                     ].map((spec) => (
                       <li
                         key={spec}
@@ -160,13 +157,13 @@ export default function AutomationPage() {
                       href="/contact?product=z-tap"
                       className="rounded-full bg-[#FECE00] px-5 py-2 text-[0.63rem] font-bold uppercase tracking-[0.14em] text-[#0A0A0A] transition-all hover:bg-[#FECE00]/85"
                     >
-                      Enquire →
+                      Get a Quote →
                     </a>
                     <a
                       href="/products/automation/z-tap"
                       className="rounded-full border border-black/[0.12] px-5 py-2 text-[0.63rem] font-bold uppercase tracking-[0.14em] text-[#0A0A0A]/50 transition-all hover:border-black/25 hover:text-[#0A0A0A]/80 md:border-[#FECE00]/20 md:text-[#FECE00]/50 md:hover:border-[#FECE00]/40 md:hover:text-[#FECE00]/80"
                     >
-                      View Z-TAP site →
+                      Book a demo / View Z-TAP site →
                     </a>
                   </div>
                 </div>

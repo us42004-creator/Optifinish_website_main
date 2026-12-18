@@ -71,8 +71,10 @@ export const metadata: Metadata = {
     description: SITE.description,
   },
   verification: {
-    // Add your Google Search Console verification token here once registered
-    // google: 'YOUR_GOOGLE_VERIFICATION_TOKEN',
+    // Set GOOGLE_SITE_VERIFICATION / BING_SITE_VERIFICATION in Vercel env to emit the tags.
+    // Not needed if the domain property is verified by DNS.
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.BING_SITE_VERIFICATION ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } : undefined,
   },
   category: 'Industrial Manufacturing',
 };
