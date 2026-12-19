@@ -86,7 +86,12 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    formats: ['image/avif', 'image/webp'],
+    // TEMPORARY: Vercel image optimisation quota is exhausted (402), so serve original files.
+    // Re-enable later (set unoptimized: false) once the quota/plan is sorted and big PNGs are compressed.
+    unoptimized: true,
+    formats: ['image/webp'],
+    deviceSizes: [640, 828, 1200, 1920],
+    imageSizes: [64, 128, 256, 384],
     minimumCacheTTL: 60 * 60 * 24 * 30,
     remotePatterns: [
       {
